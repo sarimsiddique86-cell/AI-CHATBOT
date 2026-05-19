@@ -1,0 +1,6 @@
+{
+  "name": "AI CHATBOT",
+  "description": "A smart AI chatbot built for the internship project using Gemini Pro and predefined response logic.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

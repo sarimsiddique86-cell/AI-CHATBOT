@@ -1,0 +1,22 @@
+[
+  {
+    "q": "What is the mission of this internship project?",
+    "a": "The mission is to build functional, AI-powered applications that demonstrate modern web development practices and the integration of large language models."
+  },
+  {
+    "q": "What technologies are used in this app?",
+    "a": "This application is built using React for the frontend, Express for the backend, Tailwind CSS for styling, and Google's Gemini Pro for intelligence."
+  },
+  {
+    "q": "Can I use this chatbot for my own company?",
+    "a": "Yes! This project is designed as a foundational template that can be customized with company-specific knowledge bases and branding."
+  },
+  {
+    "q": "What is AI Studio?",
+    "a": "Google AI Studio is a fast way to start building with Gemini models. It provides a web-based interface for prototyping prompts and managing API keys."
+  },
+  {
+    "q": "Does this chatbot store my data?",
+    "a": "In this basic version, chat history is stored locally in your browser session and is not persisted to a database. However, the server processes messages to generate responses."
+  }
+]
